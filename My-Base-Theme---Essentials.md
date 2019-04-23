@@ -5,7 +5,7 @@ _site_path_defs.php_ - A file of this name must be contained within the themes r
 require("{$_SERVER['DOCUMENT_ROOT']}/path_defs.php");
 
 The _path_defs.php_ file typically contains a range of global definitions required by the various custom PHP scripts.
-***
+<hr>
 _wp-custom-scripts_ - A directory of this name must be contained within the root site directory (public_html).
 
 _wp-custom-scripts/pages_ - This contains a directory structure corresponding to the page structure of the site. So for example for the web address _https://www.mysite.com/mypage_ a sub-directory by the name of _mypage_ would be created to contain any custom scripts for the given page. For the front page of the site, there would need to be a sub-directory whose name corresponds to the page slug for the front page (typically _home_).
