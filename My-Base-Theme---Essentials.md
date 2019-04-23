@@ -9,7 +9,7 @@
 * _wp-custom-scripts/categories_ - If the WordPress site contains a blog then this directory can be created to operate in a similar manner to the page hierarchy.
 
 ## Running of Custom Scripts
-When a given page is loaded from the site, the theme will check for a custom script for the given page within the hierarchy of the custom pages directory. If such a script is found then this will be run in place of the normal WordPress loop. If there is a sub-directory corresponding to the page address, then the custom script should be contained within the file __home.php_ within that directory. Alternatively the script could be contained in the file _pagename.php_ in the sub-directory for the parent page. So for example, the script for _https://www.mysite.com/page1/page2_ could be contained in one of the following two locations:-
+When a given page is loaded from the site, the theme will check for a custom script for the given page within the hierarchy of the custom pages directory. If such a script is found then this will be run in place of the normal WordPress loop. If there is a sub-directory corresponding to the page address, then the custom script should be contained within the file __home.php_ within that directory. Alternatively the script could be contained in the file _&lt;pagename&gt;.php_ in the sub-directory for the parent page. So for example, the script for _https://www.mysite.com/page1/page2_ could be contained in one of the following two locations:-
 * public_html/wp-custom-scripts/pages/page1/page2/_home.php
 * public_html/wp-custom-scripts/pages/page1/page2.php
 
