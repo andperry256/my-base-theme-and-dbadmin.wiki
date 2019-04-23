@@ -1,6 +1,6 @@
 # My Base Theme - Essentials
 ## Essential Files and Directories
-* _site_path_defs.php_ - A file of this name must be contained within the themes root directory (typically _public_html/wp-content/themes_). This file will normally contain the statement:-<br/><br/>require("{$_SERVER['DOCUMENT_ROOT']}/path_defs.php");<br/><br/>The _path_defs.php_ file typically contains a range of global definitions required by the various custom PHP scripts.
+* _site_path_defs.php_ - A file of this name must be located within the themes root directory (typically _public_html/wp-content/themes_). This file will normally contain the statement:-<br/><br/>require("{$_SERVER['DOCUMENT_ROOT']}/path_defs.php");<br/><br/>The _path_defs.php_ file typically contains a range of global definitions required by the various custom PHP scripts.
 
 * _wp-custom-scripts_ - A directory of this name must be contained within the root site directory (public_html).
 
