@@ -6,7 +6,7 @@
 
 * _wp-custom-scripts/pages_ - This contains a directory structure corresponding to the page structure of the site. So for example for the web address _https://www.mysite.com/mypage_ a sub-directory by the name of _mypage_ would be created to contain any custom scripts for the given page. For the front page of the site, there would need to be a sub-directory whose name corresponds to the page slug for the front page (typically _home_).
 
-* _wp-custom-scripts/categories - If the WordPress site contains a blog then this directory can be created to operate in a similar manner to the page hierarchy.
+* _wp-custom-scripts/categories_ - If the WordPress site contains a blog then this directory can be created to operate in a similar manner to the page hierarchy.
 
 ## Running of Custom Scripts
 When a given page is loaded from the site, the theme will check for a custom script for the given page within the hierarchy of the custom pages directory. If such a script is found then this will be run in place of the normal WordPress loop. If there is a sub-directory corresponding to the page address, then the custom script should be contained within the file __home.php_ within that directory. Alternatively the script could be contained in the file _pagename.php_ in the sub-directory for the parent page. So for example, the script for _https://www.mysite.com/page1/page2_ could be contained in one of the following two locations:-
