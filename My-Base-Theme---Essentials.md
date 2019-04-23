@@ -18,5 +18,8 @@ When a given page is loaded from the site, the theme will check for a custom scr
 
 Although the custom script is being run in place of the normal WordPress loop, it is still possible to create page content using the WordPress editor. The two following functions are defined for this purpose:-
 * output_page_header - This causes the page title to be output as an HTML level 1header.
-* get_content_part(<n>) - Where <n> is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form _[part<n>]...[/part<n>]_.
+* get_content_part(<n>) - Where <n> is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form
+[part<n>]
+...
+[/part<n>}
 
