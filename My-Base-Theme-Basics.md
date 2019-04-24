@@ -53,9 +53,9 @@ This mechanism also operates for posts within the custom categories hierarchy.
 A file _authetication.php_ can optionally be placed at one or more levels in the custom page hierarchy. This will typically contain any particular user authentication parameters associated with the page. On loading the page, any such files will be executed in order working down the hierarchy.
 
 ## Metadata
-A file _metadata.php_ can optionally be placed at one or more levels in the custom page hierarchy. This contains the setting of one or more variables used in the generation of HTML metadata. On loading the page, any such files will be executed in order working down the hierarchy.
+A file _metadata.php_ can optionally be placed at one or more levels in the custom page hierarchy. This contains the setting of one or more variables used in the generation of HTML meta tags. On loading the page, any such files will be executed in order working down the hierarchy.
 
-Details of metadata settings will be discussed in more detail later/elsewhere.
+See <a href=./Handling-of-Meta-Data>Handling of Meta Data</a> for further details.
 
 ## Custom Initialisation
 A file _init.php_ can optionally be placed at one or more levels in the custom page hierarchy. This is used to hold any custom settings not specified elsewhere. On loading the page, any such files will be executed in order working down the hierarchy.
