@@ -16,6 +16,24 @@ The following points are to be noted:-
 The custom page script will be loaded if present. Otherwise the standard WordPress loop is executed.
 
 ## shared/functions.php
+This file contains the following functions:-
+
+### output_page_header
+Text goes here
+
+### get_content_part
+Text goes here
+
+### output_meta_data
+Text goes here
+
+### output_stylesheet_link
+Text goes here
+
+### define_supercategory_taxonomy
+Text goes here
+
+### wpb_remove_loginshake
 Text goes here
 
 ## shared/setup_params.php
