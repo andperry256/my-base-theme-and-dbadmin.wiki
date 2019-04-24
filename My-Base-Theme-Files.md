@@ -8,7 +8,7 @@ If a custom footer script exists for the given page (see <a href=./My-Base-Theme
 ## header.php
 The following points are to be noted:-
 * An additional &lt;div&gt; _super_container_ is wrapped around the whole page and can be used for example to set the maximum width of the site.
-* Any header image file detected during the page load (see <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>) will be displayed.
+* Any header image file detected during page load (see <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>) will be displayed.
 * The output of the page title in the header is suppressed. 
 * The ID of the menu established during  the page load (see <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>)  will be used.
 
@@ -25,7 +25,7 @@ This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
 ### output_meta_data()
-This is called to set up HTML meta tags during the page load. Please see <a href=./Handling-of-Meta-Data>Handling of Meta Data</a> for further details.
+This is called to set up HTML meta tags during page load. Please see <a href=./Handling-of-Meta-Data>Handling of Meta Data</a> for further details.
 
 ### output_stylesheet_link($path,$sub_path)
 This function is called to load the stylesheet from a given point in the page/category hierarchy. The directory location is determined from the two parameters - $path is typically the base directory of the page/category hierarchy and $sub_path is therefore the appropriate sub-directory.
