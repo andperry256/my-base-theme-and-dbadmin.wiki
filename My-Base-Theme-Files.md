@@ -13,7 +13,7 @@ The following points are to be noted:-
 * The ID of the menu established during  the page load (see "My Base Theme Basics")  will be used.
 
 ## page.php
-The custom page script will be loaded if present. Otherwise the standard WordPress loop is execute.
+The custom page script will be loaded if present. Otherwise the standard WordPress loop is executed.
 
 ## shared/functions.php
 Text goes here
