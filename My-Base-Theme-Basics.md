@@ -32,10 +32,11 @@ The standard page footer for the theme can be overridden by creating a file _foo
 ## Menus
 The WordPress menu to be used for a given page must be specified by a file _select_menu.php_ within the custom page hierarchy. Any instance of this file overrides any items higher up the tree. Because a menu must be specified for every page, it is mandatory for _select_menu.php_ to exist at least at the top level of the hierarchy. A typical file is as follows:-
 
-> $menu_id = 'main';
-> $menu_description = 'Main';
+> $menu_id = 'main';<br/>
+> $menu_description = 'Main';<br/>
 > $hide_sidebar = true;
 
+Line 1 matches the name of the menu within the WordPress admin interface. Line 2 specifies the menu description that will appear on the button to open the menu in mobile mode. Line 3 is optional and can be used to force the WordPress sidebar to not be displayed on the page.
 
 ## Stylesheets
 Text goes here
