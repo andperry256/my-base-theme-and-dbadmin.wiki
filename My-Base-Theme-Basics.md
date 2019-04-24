@@ -15,7 +15,7 @@ When a given page is loaded from the site, the theme will check for a custom scr
 
 Although the custom script is being run in place of the normal WordPress loop, it is still possible to create page content using the WordPress editor. The two following functions are defined for this purpose:-
 * output_page_header - This causes the page title to be output as an HTML level 1header.
-* get_content_part(&lt;n&gt;) - Where &lt;n&gt; is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form:-<br/><br/>[part&lt;n&gt;]<br/>...<br/>[/part&lt;n&gt;]
+* get_content_part(&lt;n&gt;) - Where &lt;n&gt; is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form:-<br/>> [part&lt;n&gt;]<br/>...<br/>[/part&lt;n&gt;]
 
 ## Header Images
 One of more of the following files may be placed in a given directory within the page hierarchy:-
@@ -39,7 +39,7 @@ The WordPress menu to be used for a given page must be specified by a file _sele
 Line 1 matches the name of the menu within the WordPress admin interface. Line 2 specifies the menu description that will appear on the button to open the menu in mobile mode. Line 3 is optional and can be used to force the WordPress sidebar to not be displayed on the page.
 
 ## Stylesheets
-Text goes here
+The standard theme stylesheet _style.css_ will be loaded into every page. Further stylesheets can be created by way of a file _styles.css_ at various levels in the custom page hierarchy (note the slight difference in filename from the standard stylesheet). When a page is loaded the theme works down the custom page hierarchy. All stylesheet files are added in that order.
 
 ## Authentication
 Text goes here
