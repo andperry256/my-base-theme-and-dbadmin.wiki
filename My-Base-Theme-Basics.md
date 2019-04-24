@@ -1,4 +1,4 @@
-# My Base Theme - Essentials
+# My Base Theme - Basics
 ## Essential Files and Directories
 * _site_path_defs.php_ - A file of this name must be located within the themes root directory (typically _public_html/wp-content/themes_). This file will normally contain the statement:-<br/><br/>require("{$_SERVER['DOCUMENT_ROOT']}/path_defs.php");<br/><br/>The _path_defs.php_ file typically contains a range of global definitions required by the various custom PHP scripts.
 
@@ -18,7 +18,13 @@ Although the custom script is being run in place of the normal WordPress loop, i
 * get_content_part(&lt;n&gt;) - Where &lt;n&gt; is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form:-<br/><br/>[part&lt;n&gt;]<br/>...<br/>[/part&lt;n&gt;]
 
 ## Header Images
-Text goes here
+One of more of the following files may be placed in a given directory within the page hierarchy:-
+* header_image.png
+* header_image.jpg
+* header_image_mobile.png
+* header_image_mobile.jpg
+
+On loading the page the theme works down the hierarchy to the page in question looking for image files to be used as the page header. If files are found at more than one level then the ones at the lower level take precedence. If a *.png file and the corresponding *.jpg file are found in the same location then the *.png file is selected. Items 3 and 4 in the list above are for use in mobile mode. Items 1 and 2 are used in desktop mode, but will also be used in mobile mode if mobile files are not specified.
 
 ## Footers
 Text goes here
