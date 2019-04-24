@@ -30,6 +30,8 @@ One of more of the following files may be placed in a given directory within the
 
 On loading the page the theme works down the hierarchy to the page in question looking for image files to be used as the page header. If files are found at more than one level then the ones at the lower level take precedence. If a *.png file and the corresponding *.jpg file are found in the same location then the *.png file is selected. Items 3 and 4 in the list above are for use in mobile mode. Items 1 and 2 are used in desktop mode, but will also be used in mobile mode if mobile files are not specified.
 
+This mechanism also operates for posts within the custom categories hierarchy.
+
 ## Footers
 The standard page footer for the theme can be overridden by creating a file _footer.php_ at one or more levels in the custom page hierarchy and this holds the alternative footer content. Each _footer.php_ file overrides any items higher up the tree.
 
@@ -44,6 +46,8 @@ Line 1 matches the name of the menu within the WordPress admin interface. Line 2
 
 ## Stylesheets
 The standard theme stylesheet _style.css_ will be loaded into every page. Further stylesheets can be created by way of a file _styles.css_ at various levels in the custom page hierarchy (note the slight difference in filename from the standard stylesheet). When a page is loaded, the theme works down the tree loading in order any stylesheets that are found.
+
+This mechanism also operates for posts within the custom categories hierarchy.
 
 ## Authentication
 A file _authetication.php_ can optionally be placed at one or more levels in the custom page hierarchy. This will typically contain any particular user authentication parameters associated with the page. On loading the page, any such files will be executed in order working down the hierarchy.
