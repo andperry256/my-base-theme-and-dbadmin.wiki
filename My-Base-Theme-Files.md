@@ -7,6 +7,7 @@ If a custom footer script exists for the given page (see <a href=./My-Base-Theme
 
 ## header.php
 The following points are to be noted:-
+* A global variable for "link version" is set up. By default this is set to "yymm01" where "yymm" is the year and month of the current date. This is used in stylesheet references to force periodic refreshing of the browser cache.
 * An additional &lt;div&gt; _super_container_ is wrapped around the whole page and can be used for example to set the maximum width of the site.
 * Any header image file detected during page load (see <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>) will be displayed.
 * The output of the page title in the header is suppressed. 
