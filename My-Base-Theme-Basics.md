@@ -17,9 +17,9 @@ Although the custom script is being run in place of the normal WordPress loop, i
 * output_page_header() - This causes the page title to be output as an HTML level 1 header.
 * get_content_part(&lt;n&gt;) - Where &lt;n&gt; is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form:-
 
-    [part&lt;n&gt;]
+    [part<n>]
     ...
-    [/part&lt;n&gt;]
+    [/part<n>]
 
 ## Header Images
 One of more of the following files may be placed in a given directory within the page hierarchy:-
