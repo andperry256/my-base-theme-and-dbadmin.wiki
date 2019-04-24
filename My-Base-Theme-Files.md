@@ -6,10 +6,14 @@ This page gives a brief description of the files within the theme that either di
 If a custom footer script exists for the given page (see "My Base Theme Basics") then this will be loaded.
 
 ## header.php
-Text goes here
+The following points are to be noted:-
+* An additional &lt;div&gt; _super_container_ is wrapped around the whole page and can be used for example to set the maximum width of the site.
+* Any header image file detected during the page load (see "My Base Theme Basics") will be displayed.
+* The output of the page title in the header is suppressed. 
+* The ID of the menu established during  the page load (see "My Base Theme Basics")  will be used.
 
 ## page.php
-Text goes here
+The custom page script will be loaded if present. Otherwise the standard WordPress loop is execute.
 
 ## shared/functions.php
 Text goes here
