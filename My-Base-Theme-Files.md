@@ -18,22 +18,22 @@ The custom page script will be loaded if present. Otherwise the standard WordPre
 ## shared/functions.php
 This file contains the following functions:-
 
-### output_page_header
+### output_page_header()
 This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
-### get_content_part
+### get_content_part($part_no)
 This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
-### output_meta_data
+### output_meta_data()
 This is described under <a href=./Handling-of-Meta-Data>Handling of Meta Data</a>.
 
-### output_stylesheet_link
+### output_stylesheet_link($path,$sub_path)
 Text goes here
 
-### define_supercategory_taxonomy
+### define_supercategory_taxonomy()
 Text goes here
 
-### wpb_remove_loginshake
+### wpb_remove_loginshake()
 Text goes here
 
 ## shared/setup_params.php
