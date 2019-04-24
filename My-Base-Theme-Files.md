@@ -22,10 +22,10 @@ This file contains the following functions:-
 This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
 ### get_content_part
-This is described under "<a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
+This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
 ### output_meta_data
-Text goes here
+This is described under <a href=./Handling-of-Meta-Data>Handling of Meta Data</a>.
 
 ### output_stylesheet_link
 Text goes here
