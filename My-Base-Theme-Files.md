@@ -8,9 +8,9 @@ If a custom footer script exists for the given page (see <a href=./My-Base-Theme
 ## header.php
 The following points are to be noted:-
 * An additional &lt;div&gt; _super_container_ is wrapped around the whole page and can be used for example to set the maximum width of the site.
-* Any header image file detected during the page load (see "My Base Theme Basics") will be displayed.
+* Any header image file detected during the page load (see <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>) will be displayed.
 * The output of the page title in the header is suppressed. 
-* The ID of the menu established during  the page load (see "My Base Theme Basics")  will be used.
+* The ID of the menu established during  the page load (see <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>)  will be used.
 
 ## page.php
 The custom page script will be loaded if present. Otherwise the standard WordPress loop is executed.
@@ -19,10 +19,10 @@ The custom page script will be loaded if present. Otherwise the standard WordPre
 This file contains the following functions:-
 
 ### output_page_header
-This has already been described under "My Base Theme Basics".
+This has already been described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
 ### get_content_part
-This has already been described under "My Base Theme Basics".
+This has already been described under "<a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
 ### output_meta_data
 Text goes here
