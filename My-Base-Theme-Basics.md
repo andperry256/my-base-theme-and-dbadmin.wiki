@@ -31,7 +31,7 @@ On loading the page the theme works down the hierarchy to the page in question l
 The standard page footer for the theme can be overridden by creating a file _footer.php_ at one or more levels in the custom page hierarchy and this holds the alternative footer content. Each _footer.php_ file overrides any items higher up the tree.
 
 ## Menus
-The WordPress menu to be used for a given page must be specified by a file _select_menu.php_ within the custom page hierarchy. Any instance of this file overrides items higher up the tree. Because a menu must be specified for every page, it is mandatory for _select_menu.php_ to exist at least at the top level of the hierarchy. A typical _select_menu.php_ file is as follows:-
+The WordPress menu to be used for a given page must be specified by a file _select_menu.php_ within the custom page hierarchy. Any instance of this file overrides items higher up the tree. Because a menu must be specified for every page, it is mandatory for _select_menu.php_ to exist at least at the top level of the hierarchy. (N.B. Any requirement to hide the menu on a given page should be handled within the child theme.) A typical _select_menu.php_ file is as follows:-
 
 > $menu_id = 'main';<br/>
 > $menu_description = 'Main';<br/>
