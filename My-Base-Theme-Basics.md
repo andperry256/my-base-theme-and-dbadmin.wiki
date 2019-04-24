@@ -14,7 +14,7 @@ When a given page is loaded from the site, the theme will check for a custom scr
 * public_html/wp-custom-scripts/pages/page1/page2.php
 
 Although the custom script is being run in place of the normal WordPress loop, it is still possible to create page content using the WordPress editor. The two following functions are defined for this purpose:-
-* output_page_header - This causes the page title to be output as an HTML level 1 header.
+* output_page_header() - This causes the page title to be output as an HTML level 1 header.
 * get_content_part(&lt;n&gt;) - Where &lt;n&gt; is an integer parameter. This causes a  given block of text from the WordPress page to be output. The text block within the WordPress page must be enclosed within a tag set of the form:-
 > [part&lt;n&gt;]<br/>...<br/>[/part&lt;n&gt;]
 
@@ -43,10 +43,12 @@ Line 1 matches the name of the menu within the WordPress admin interface. Line 2
 The standard theme stylesheet _style.css_ will be loaded into every page. Further stylesheets can be created by way of a file _styles.css_ at various levels in the custom page hierarchy (note the slight difference in filename from the standard stylesheet). When a page is loaded, the theme works down the tree loading all stylesheets that are found.
 
 ## Authentication
-Text goes here
+A file _authetication.php_ can optionally be placed at one or more levels in the custom page hierarchy. This will typically contain any particular user authentication parameters associated with the page. On loading the page, any such files will be executed on order working down the hierarchy.
 
 ## Metadata
-Text goes here
+A file _metadata.php_ can optionally be placed at one or more levels in the custom page hierarchy. This contains the setting of one or more variables used in the generation of HTML metadata. On loading the page, any such files will be executed on order working down the hierarchy.
+
+Details of metadata settings will be discussed in more detail later/elsewhere.
 
 ## Custom Initialisation
-Text goes here
+A file _init.php_ can optionally be placed at one or more levels in the custom page hierarchy. This ise used to hold any custom settings not specified elsewhere. On loading the page, any such files will be executed on order working down the hierarchy.
