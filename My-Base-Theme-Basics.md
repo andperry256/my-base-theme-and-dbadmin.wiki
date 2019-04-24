@@ -27,10 +27,15 @@ One of more of the following files may be placed in a given directory within the
 On loading the page the theme works down the hierarchy to the page in question looking for image files to be used as the page header. If files are found at more than one level then the ones at the lower level take precedence. If a *.png file and the corresponding *.jpg file are found in the same location then the *.png file is selected. Items 3 and 4 in the list above are for use in mobile mode. Items 1 and 2 are used in desktop mode, but will also be used in mobile mode if mobile files are not specified.
 
 ## Footers
-The standard page footer for the theme can be overridden by creating a file _footer.php_ at one or more levels in the page hierarchy and this holds the alternative footer content. Each _footer.php_ file overrides any items higher up the tree.
+The standard page footer for the theme can be overridden by creating a file _footer.php_ at one or more levels in the custom page hierarchy and this holds the alternative footer content. Each _footer.php_ file overrides any items higher up the tree.
 
 ## Menus
-Text goes here
+The WordPress menu to be used for a given page must be specified by a file _select_menu.php_ within the custom page hierarchy. Any instance of this file overrides any items higher up the tree. Because a menu must be specified for every page, it is mandatory for _select_menu.php_ to exist at least at the top level of the hierarchy. A typical file is as follows:-
+
+> $menu_id = 'main';
+> $menu_description = 'Main';
+> $hide_sidebar = true;
+
 
 ## Stylesheets
 Text goes here
