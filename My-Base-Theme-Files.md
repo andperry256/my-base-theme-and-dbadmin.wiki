@@ -28,7 +28,7 @@ This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 This is described under <a href=./Handling-of-Meta-Data>Handling of Meta Data</a>.
 
 ### output_stylesheet_link($path,$sub_path)
-This function is called to load the stylesheet from a given point in the page or category hierarchy. The directory location is determined from the two parameters - $path is typically the base directory of the page or category hierarchy and $sub_path is therefore the appropriate sub-directory.
+This function is called to load the stylesheet from a given point in the page/category hierarchy. The directory location is determined from the two parameters - $path is typically the base directory of the page/category hierarchy and $sub_path is therefore the appropriate sub-directory.
 
 ### define_supercategory_taxonomy()
 This function is called to register the _supercategory_ taxonomy if this has been globally enabled by the child theme. See  <a href=./Supercategories>Supercategories</a> for more details on the handling of supercategories.
