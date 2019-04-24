@@ -25,7 +25,7 @@ This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 This is described under <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
 
 ### output_meta_data()
-This is described under <a href=./Handling-of-Meta-Data>Handling of Meta Data</a>.
+This is called to set up HTML meta tags during the page load. Please see <a href=./Handling-of-Meta-Data>Handling of Meta Data</a> for further details.
 
 ### output_stylesheet_link($path,$sub_path)
 This function is called to load the stylesheet from a given point in the page/category hierarchy. The directory location is determined from the two parameters - $path is typically the base directory of the page/category hierarchy and $sub_path is therefore the appropriate sub-directory.
