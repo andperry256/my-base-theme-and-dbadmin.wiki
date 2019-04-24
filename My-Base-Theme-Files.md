@@ -19,4 +19,4 @@ The custom page script will be loaded if present. Otherwise the standard WordPre
 Text goes here
 
 ## shared/setup_params.php
-Text goes here
+This file contains the code for executing the various page load operations as described in "My Base Theme Basics".
