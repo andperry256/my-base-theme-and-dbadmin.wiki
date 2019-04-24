@@ -37,4 +37,4 @@ This function is called to register the _supercategory_ taxonomy if this has bee
 This function is called to remove the shaking of the login screen on a failed login (deemed to be irritating!).
 
 ## shared/setup_params.php
-This file contains the code for executing the various page load operations as described in "My Base Theme Basics".
+This file contains the code for executing the various page load operations as described in <a href=./My-Base-Theme-Basics>My Base Theme Basics</a>.
