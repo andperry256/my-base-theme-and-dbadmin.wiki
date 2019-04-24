@@ -40,7 +40,7 @@ The WordPress menu to be used for a given page must be specified by a file _sele
 Line 1 matches the name of the menu within the WordPress admin interface. Line 2 specifies the menu description that will appear on the button to open the menu in mobile mode. Line 3 is optional and can be used to force the WordPress sidebar to not be displayed on the page.
 
 ## Stylesheets
-The standard theme stylesheet _style.css_ will be loaded into every page. Further stylesheets can be created by way of a file _styles.css_ at various levels in the custom page hierarchy (note the slight difference in filename from the standard stylesheet). When a page is loaded, the theme works down the tree loading all stylesheets that are found.
+The standard theme stylesheet _style.css_ will be loaded into every page. Further stylesheets can be created by way of a file _styles.css_ at various levels in the custom page hierarchy (note the slight difference in filename from the standard stylesheet). When a page is loaded, the theme works down the tree loading in order any stylesheets that are found.
 
 ## Authentication
 A file _authetication.php_ can optionally be placed at one or more levels in the custom page hierarchy. This will typically contain any particular user authentication parameters associated with the page. On loading the page, any such files will be executed on order working down the hierarchy.
