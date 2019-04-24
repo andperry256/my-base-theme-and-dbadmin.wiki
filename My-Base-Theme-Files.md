@@ -19,10 +19,10 @@ The custom page script will be loaded if present. Otherwise the standard WordPre
 This file contains the following functions:-
 
 ### output_page_header
-Text goes here
+This has already been described under "My Base Theme Basics".
 
 ### get_content_part
-Text goes here
+This has already been described under "My Base Theme Basics".
 
 ### output_meta_data
 Text goes here
