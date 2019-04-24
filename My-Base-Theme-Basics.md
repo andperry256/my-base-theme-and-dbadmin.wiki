@@ -51,4 +51,4 @@ A file _metadata.php_ can optionally be placed at one or more levels in the cust
 Details of metadata settings will be discussed in more detail later/elsewhere.
 
 ## Custom Initialisation
-A file _init.php_ can optionally be placed at one or more levels in the custom page hierarchy. This ise used to hold any custom settings not specified elsewhere. On loading the page, any such files will be executed on order working down the hierarchy.
+A file _init.php_ can optionally be placed at one or more levels in the custom page hierarchy. This is used to hold any custom settings not specified elsewhere. On loading the page, any such files will be executed on order working down the hierarchy.
